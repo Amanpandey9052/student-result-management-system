@@ -1,10 +1,6 @@
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/**
- * Represents one student and all the subject marks they've been given.
- * Encapsulation: fields are private, accessed only through methods.
- */
 public class Student {
 
     private String id;
